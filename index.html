@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hunter Weather</title>
+    <link rel="stylesheet" href="Weather.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <main class="styling">
+
+    
+        <h1 id="Hunter">Hunter Weather</h1>
+    
+        <div class="Handle-search">
+           
+            <label for="city">City:</label>
+    
+            <input type="text" id="city" placeholder="Enter city..">  <button type="button" id="search">Search <i class="fa-solid fa-magnifying-glass"></i></button>
+    
+        </div>
+    
+    
+        <div class="loader  hide">
+    
+            <span id="spinner"></span>
+    
+        </div>
+    
+        <div class="weather-Card hide">
+            <div class="weather-items">
+           
+                <div id="icon">
+           
+                    <img id="weather-icon" src="" alt="weather-icon">
+           
+                </div>
+        
+            </div>
+
+            
+            <div class="weather-items">
+            
+            
+                <span class="label">Temperature:</span> 
+            
+            
+                <span id="temp"></span>
+        
+        
+            </div>
+    
+            <div class="weather-items">
+            
+                <span class="label">City:</span> 
+            
+                <span id="searched-city"></span>
+            </div>
+
+
+        
+        <div class="weather-items">
+            
+            <span class="label">Description:</span> 
+          
+            <span id="description"></span>
+               
+        </div>
+        
+
+    
+        <div class="Info-card">
+        
+            <div class="Info-item">
+            
+                <span class="label">Humidity:</span> 
+                
+                <span id="humidity"></span>   
+                       
+       
+            </div>
+       
+        
+        <div class="Info-item">
+            
+            <span class="label">Wind:</span> 
+            
+            <span id="wind"></span>           
+       </div>
+        
+       <div class="Info-item">
+            
+         
+        <span class="label">Feels like: </span> 
+        
+        <span id="feels"></span>          
+    
+       
+    </div>    
+    
+</div>
+    
+</div>
+    
+</div>
+
+<div class="Moreinfo hide">
+
+    <span class="label">Error:</span> <span id="err"></span>
+
+</div>
+
+</main>
+
+<script src="Weather.js"></script>
+</body>
+</html>
